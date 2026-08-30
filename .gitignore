@@ -1,0 +1,10 @@
+.dart_tool/
+.idea/
+android/.gradle
+build/
+build_new/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+ios/.symlinks/
+*.lock
